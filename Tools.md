@@ -12,9 +12,17 @@
 
   > _Список сокращений для работы с Emmet_
 
+* [ВЕБИНАР ОТ JETBRAINS!](https://www.youtube.com/watch?v=Ozt8pBq9Mys)
+
+  > _ВЕБИНАР ОТ JETBRAINS! Автоматизируй все! Или как настроить WebStorm и инструменты разработки_
+
+* [IDE WebStorm](https://www.youtube.com/watch?v=AEh1TBUWTvA&list=PL9lusFdKSvKDyHRkPm5it53VldnRVwtfO)
+
+  > _Серия видео по работе с IDE WebStorm_
+
 * [Автоматизация для фронтендеров](https://www.youtube.com/watch?v=y9ERi0PhHEo)
 
-  > _Мастер класс по автоматизации фронтенд разработки (видео)_
+  > _Мастер класс от HTML Academy по автоматизации фронтенд разработки (видео)_
 
 * [Bower - менеджер пакетов](http://nano.sapegin.ru/all/bower)
 
