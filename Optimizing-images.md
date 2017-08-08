@@ -12,6 +12,6 @@
 
   > _Статья об оптимизации изображения для web_
 
-* [Оптимизация изображений](https://developers.google.com/web/fundamentals/performance/optimizing-content-efficiency/image-optimization?hl=ru
+* [Оптимизация изображений](https://developers.google.com/web/fundamentals/performance/optimizing-content-efficiency/image-optimization?hl=ru)
 
   > _Статья об оптимизации изображения на developers.google.com_
