@@ -1,8 +1,8 @@
 Подборка интересностей.
 
-* [Пример анимации на SVG](https://codepen.io/jhnsnc/pen/Mprdaa)
+* [Tessellation Transition](https://codepen.io/jhnsnc/pen/Mprdaa)
 
-  > _Описание._
+  > _Пример работы анимации через svg._
 
 * [YouTube (mostly, but not only) channels for frontend developers](https://github.com/andrew--r/channels)
 
