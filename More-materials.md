@@ -26,4 +26,12 @@
 
 * [HTML Шорты](https://www.youtube.com/playlist?list=PLQJNT2fdCJngOj0mGZaTcZRyfSBTCWHe1)
 
-  > _Вадим Макеев в новом шоу «HTML-шорты»_
+  > _Вадим Макеев в новом шоу «HTML-шорты» (Видео)_
+
+* [Наиболее адекватное руководство по ФП от профессора Фрисби»](https://github.com/MostlyAdequate/mostly-adequate-guide-ru?utm_source=forwebdev_tlgrm&utm_medium=announcement&utm_campaign=naibolee-adekvatnoe-rukovodstvo-po-fp-o)
+
+  > _Эта книга рассказывает о парадигме функционального программирования в общем._
+
+* [Эффективная работа в командной строке: навигация и поиск](https://ru.hexlet.io/blog/posts/effective_shell_navigation)
+
+  > _Это первая часть серии заметок, которая содержит практические советы по использованию командной строки более эффективно._
