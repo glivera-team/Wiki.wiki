@@ -14,15 +14,15 @@
 
 * [ВЕБИНАР ОТ JETBRAINS!](https://www.youtube.com/watch?v=Ozt8pBq9Mys)
 
-  > _Автоматизируй все! Или как настроить WebStorm и инструменты разработки (Видео 🎥)_
+  > _Автоматизируй все! Или как настроить WebStorm и инструменты разработки (Видео)_
 
 * [IDE WebStorm](https://www.youtube.com/watch?v=AEh1TBUWTvA&list=PL9lusFdKSvKDyHRkPm5it53VldnRVwtfO)
 
-  > _Серия видео по работе с IDE WebStorm (Видео 🎥)_
+  > _Серия видео по работе с IDE WebStorm (Видео)_
 
 * [Автоматизация для фронтендеров](https://www.youtube.com/watch?v=y9ERi0PhHEo)
 
-  > _Мастер класс от HTML Academy по автоматизации фронтенд разработки (Видео 🎥)_
+  > _Мастер класс от HTML Academy по автоматизации фронтенд разработки (Видео)_
 
 * [Bower - менеджер пакетов](http://nano.sapegin.ru/all/bower)
 
@@ -38,7 +38,7 @@
 
 * [Git за 100 минут](https://www.youtube.com/playlist?list=PLFEoX6sZK2G2BXRQYJ0VWq75sNxa-QRFe)
 
-  > _Быстро о гите и работе с ним (Видео 🎥)_
+  > _Быстро о гите и работе с ним (Видео)_
 
 * [Скринкаст по Webpack](https://learn.javascript.ru/screencast/webpack)
 
@@ -46,8 +46,8 @@
 
 * [Автоматизация хранения графики](https://www.youtube.com/watch?v=tJmI8p6Ms_M)
 
-  > _Вебинар от 2GIS. Тимофей Чаптыков (Видео 🎥)_
+  > _Вебинар от 2GIS. Тимофей Чаптыков (Видео)_
 
 * [Суперсилы Chrome Dev Tools](https://www.youtube.com/watch?v=tJmI8p6Ms_M)
 
-  > _Роман Сальников, 2GIS (Видео 🎥)_
+  > _Роман Сальников, 2GIS (Видео)_
