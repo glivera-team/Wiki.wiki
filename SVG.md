@@ -4,10 +4,6 @@
 
   > _Практическое руководствово_
 
-* [SVG в вебе](https://svgontheweb.com/ru/)
-
-  > _Практическое руководствово_
-
 * [Улитка с помощью SVG](https://www.youtube.com/watch?v=gsEvK9L-H7A)
 
   > _Скоростное написание кода от Ana Tudor (Видео)_
