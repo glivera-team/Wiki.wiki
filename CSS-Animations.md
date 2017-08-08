@@ -2,7 +2,7 @@
 
 * [Примеры анимаций](http://animista.net/)
 
-  > _Описание_
+  > _Сервис animista позволяет настраивать анимацию под любые ваши потребности._
 
 * [Библиотека Animatelo](https://gibbok.github.io/animatelo/)
 
@@ -10,16 +10,16 @@
 
 * [CSS-анимация подождет](https://habrahabr.ru/post/325342/)
 
-  > _Описание_
+  > _В статье описывается один из методов по работе с анимациями._
 
-* [Ана Тюдор лайвкодит с пояснениями анимированный паттерн на CSS](https://www.youtube.com/watch?v=Xt1fnAVuO9g&feature=youtu.be)
+* [Ана Тюдор лайвкодит с пояснениями о том как работает анимированный паттерн на CSS](https://www.youtube.com/watch?v=Xt1fnAVuO9g&feature=youtu.be)
 
-  > _Описание_
+  > _Видео с пояснениями о том как работает анимированный паттерн на CSS._
 
 * [CSS Animations vs the Web Animations API](https://bitsofco.de/css-animations-vs-the-web-animations-api/)
 
-  > _Описание_
+  > _Сравнение CSS Animations и Web Animations API._
 
 * [Знакомство с анимацией CSS3: гайд для начинающих](https://tproger.ru/translations/css3-animation-step-by-step/)
 
-  > _Описание_
+  > _Туториал для новичков по анимации в CSS3._
