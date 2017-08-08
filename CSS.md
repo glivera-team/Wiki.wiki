@@ -23,3 +23,7 @@
 * [Сколько весят селекторы?](http://css.yoksel.ru/specifity/)
 
   > _Описание_
+
+* [CSS Database, список CSS-нововведений со статусом их рассмотрения от черновика до стандарта](http://css-live.ru/articles/znakomstvo-s-object-fit.html)
+
+  > _Описание_
