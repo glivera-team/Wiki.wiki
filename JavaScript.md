@@ -34,8 +34,8 @@
 
 * [An Introduction to jQuery](https://www.digitalocean.com/community/tutorials/an-introduction-to-jquery)
 
-  > _ Руководство для новичков по использованию и пониманию jQuery _
+  > _Руководство для новичков по использованию и пониманию jQuery_
 
 * [Simple jQuery Examples](https://www.taniarascia.com/simple-jquery-examples-with-code-and-demos/)
 
-  > _ Простые примеры jQuery с кодом и демонстрацией_
+  > _Простые примеры jQuery с кодом и демонстрацией_
