@@ -36,7 +36,7 @@
 
   > _Подробное руководство по работе с Git_
 
-* [git за 100 минут](https://www.youtube.com/playlist?list=PLFEoX6sZK2G2BXRQYJ0VWq75sNxa-QRFe)
+* [Git за 100 минут](https://www.youtube.com/playlist?list=PLFEoX6sZK2G2BXRQYJ0VWq75sNxa-QRFe)
 
   > _Быстро о гите и работе с ним_
 
