@@ -28,6 +28,6 @@
 
   > _Описание_
 
-* [Inline SVG vs Icon Fonts [CAGEMATCH](https://css-tricks.com/icon-fonts-vs-svg/)
+* [Inline SVG vs Icon Fonts [CAGEMATCH]](https://css-tricks.com/icon-fonts-vs-svg/)
 
   > _Иконочный шрифт или SVG?_
