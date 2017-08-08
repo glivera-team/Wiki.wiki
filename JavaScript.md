@@ -39,3 +39,7 @@
 * [Simple jQuery Examples](https://www.taniarascia.com/simple-jquery-examples-with-code-and-demos/)
 
   > _Простые примеры jQuery с кодом и демонстрацией_
+
+* [RainEffect](https://tympanus.net/codrops/2015/11/04/rain-water-effect-experiments/)
+
+  > _Создание эффекта дождя на WebGL._
