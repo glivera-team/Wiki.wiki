@@ -1,5 +1,13 @@
 Подборка статей на разные темы.
 
+* [GreenSock](https://www.youtube.com/playlist?list=PLZPPsh_ba_ERRTdC8UBUnyk2vScciM5Xx)
+
+  > _Серия видео по работе с фреймворком GreenSock для создания анимации (Видео)_
+
+* [KharkivCSS#2 2017](https://www.youtube.com/watch?v=GSZUNeE2rkw)
+
+  > _Андрей Бойко "Построение сложных анимационных интерфейсов (Видео)_
+
 * [Как работать с CSS-препроцессорами и БЭМ](http://nicothin.github.io/idiomatic-pre-CSS/)
 
   > _Список рекомендаций по неусложнению жизни себе и другим участникам проекта по вёрстке._
