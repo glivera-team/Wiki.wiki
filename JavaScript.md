@@ -43,3 +43,7 @@
 * [RainEffect](https://tympanus.net/codrops/2015/11/04/rain-water-effect-experiments/)
 
   > _Создание эффекта дождя на WebGL._
+
+* [Typed.js](http://www.mattboldt.com/demos/typed-js/)
+
+  > _Эффект печатания текста._
