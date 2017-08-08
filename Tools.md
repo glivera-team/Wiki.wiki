@@ -31,6 +31,15 @@
 * [NPM для начинающих](http://prgssr.ru/development/vvedenie-v-paketnyj-menedzher-npm-dlya-nachinayushih.html)
 
   > _Введение в пакетный менеджер NPM для начинающих. Peter Dierx. Перевод prgssr.ru_
+
 * [Перевод книги "Pro Git"](https://git-scm.com/book/ru/v1)
 
   > _Подробное руководство по работе с Git_
+
+* [git за 100 минут](https://www.youtube.com/playlist?list=PLFEoX6sZK2G2BXRQYJ0VWq75sNxa-QRFe)
+
+  > _Быстро о гите и работе с ним_
+
+* [Скринкаст по Webpack](https://learn.javascript.ru/screencast/webpack)
+
+  > _Модульный frontend при помощи Webpack. Отличный скринкаст от learn.javascript.ru_
