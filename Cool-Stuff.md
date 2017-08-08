@@ -1,1 +1,17 @@
 Подборка интересностей.
+
+* [Пример анимации на SVG](https://codepen.io/jhnsnc/pen/Mprdaa)
+
+  > _Описание._
+
+* [YouTube (mostly, but not only) channels for frontend developers](https://github.com/andrew--r/channels)
+
+  > _Список ютуб каналов для фронтенд-разработчика._
+
+* [Адаптивная таблица Менделеева на CSS-гридах](https://codepen.io/dudleystorey/full/rmWMXY/?utm_source=forwebdev_tlgrm&utm_medium=announcement&utm_campaign=adaptivnaya-tablitsa-mendeleeva-na-css-gri)
+
+  > _Пример адаптивной таблицы Менделеева на CSS-гридах._
+
+* [CSS only scroll indicator](https://codepen.io/MadeByMike/pen/ZOrEmr)
+
+  > _Индикатор скролла на чистом CSS._
