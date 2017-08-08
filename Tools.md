@@ -14,7 +14,7 @@
 
 * [ВЕБИНАР ОТ JETBRAINS!](https://www.youtube.com/watch?v=Ozt8pBq9Mys)
 
-  > _ВЕБИНАР ОТ JETBRAINS! Автоматизируй все! Или как настроить WebStorm и инструменты разработки_
+  > _Автоматизируй все! Или как настроить WebStorm и инструменты разработки_
 
 * [IDE WebStorm](https://www.youtube.com/watch?v=AEh1TBUWTvA&list=PL9lusFdKSvKDyHRkPm5it53VldnRVwtfO)
 
