@@ -1,2 +1,2 @@
-### test sidebar
-[shopify](https://github.com/glivera-team/Wiki/wiki/Shopify)
+### Shopify
+[Полезные ссылки](https://github.com/glivera-team/Wiki/wiki/Shopify)
