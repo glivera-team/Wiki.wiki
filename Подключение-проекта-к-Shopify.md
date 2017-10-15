@@ -17,6 +17,8 @@
 
 5. Создать private app через админку Shopify (Generate credentials in the Shopify admin). Установить 
 
-6. В `config.yml` указать password. Пароль берем тут: https://shopify.com/admin/apps/private 
+6. В `config.yml` указать password. Пароль берем тут: https://shopify.com/admin/apps/private
+
+   ![](https://shopify.github.io/slate/assets/images/app-credentials.jpg) 
 
 7. После этих манипуляций можно использовать команды Slate: `build`, `sync`, `watch`
