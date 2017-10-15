@@ -1,4 +1,4 @@
 ### Shopify
 [**Полезные ссылки**](https://github.com/glivera-team/Wiki/wiki/Shopify)
 
-[**Разработка темы**](https://github.com/glivera-team/Wiki/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-Slate)
+[**Установка Slate**](https://github.com/glivera-team/Wiki/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-Slate)
