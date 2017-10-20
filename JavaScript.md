@@ -47,3 +47,7 @@
 * [Typed.js](http://www.mattboldt.com/demos/typed-js/)
 
   > _Эффект печатания текста._
+
+* [Flipcountdown](https://github.com/xdan/flipcountdown)
+
+  > _Таймер обратного отсчета._
