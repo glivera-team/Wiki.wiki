@@ -76,7 +76,7 @@
 
 ## 3. Создание структуры для шаблона reset_password.liquid
 
-Файл `reset_password.liquid` он ответственен за сброс пароля. Если у вас его нет, вы также можете его создать в админке выбрав файл `reset_password`.
+Файл `reset_password.liquid` отвечает за сброс пароля. Если у вас его нет, вы также можете его создать в админке выбрав файл `reset_password`.
 
 ![image.5](https://image.ibb.co/nmzXRR/restore_password_6.png)
 
