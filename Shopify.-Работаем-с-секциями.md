@@ -81,7 +81,9 @@ _рис.6_
 
 Если посмотреть на вывод секции на странице, то мы заметим, что она обернута элементом `<div>` с уникальным идентификатором и классом `shopify-section`.
 
-`<div id="shopify-section-footer" class="shopify-section">`
+```HTML
+<div id="shopify-section-footer" class="shopify-section">
+```
 
 Этому элементу можно добавить пользовательский класс используя свойство `“class”` в вашем JSON (см. рис. 7)
 
