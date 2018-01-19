@@ -1,27 +1,27 @@
 # Overview
 
 ## Front-end
-* [Чеклист верстки](https://github.com/glivera-team/Wiki/wiki/%D0%A7%D0%B5%D0%BA%D0%BB%D0%B8%D1%81%D1%82-%D0%B2%D0%B5%D1%80%D1%81%D1%82%D0%BA%D0%B8)
+[Чеклист верстки](https://github.com/glivera-team/Wiki/wiki/%D0%A7%D0%B5%D0%BA%D0%BB%D0%B8%D1%81%D1%82-%D0%B2%D0%B5%D1%80%D1%81%D1%82%D0%BA%D0%B8)
 
-* [HTML](https://github.com/glivera-team/Wiki/wiki/HTML)
+[HTML](https://github.com/glivera-team/Wiki/wiki/HTML)
 
-* [CSS](https://github.com/glivera-team/Wiki/wiki/CSS)
+[CSS](https://github.com/glivera-team/Wiki/wiki/CSS)
 
-* [CSS Animations](https://github.com/glivera-team/Wiki/wiki/CSS-Animations)
+[CSS Animations](https://github.com/glivera-team/Wiki/wiki/CSS-Animations)
 
-* [Flexbox](https://github.com/glivera-team/Wiki/wiki/Flexbox)
+[Flexbox](https://github.com/glivera-team/Wiki/wiki/Flexbox)
 
-* [CSS Grid layout](https://github.com/glivera-team/Wiki/wiki/Grid-Layout)
+[CSS Grid layout](https://github.com/glivera-team/Wiki/wiki/Grid-Layout)
 
-* [JavaScript](https://github.com/glivera-team/Wiki/wiki/JavaScript)
+[JavaScript](https://github.com/glivera-team/Wiki/wiki/JavaScript)
 
-* [SVG](https://github.com/glivera-team/Wiki/wiki/SVG)
+[SVG](https://github.com/glivera-team/Wiki/wiki/SVG)
 
-* [Optimizing images](https://github.com/glivera-team/Wiki/wiki/Optimizing-images)
+[Optimizing images](https://github.com/glivera-team/Wiki/wiki/Optimizing-images)
 
-* [More materials](https://github.com/glivera-team/Wiki/wiki/More-materials)
+[More materials](https://github.com/glivera-team/Wiki/wiki/More-materials)
 
-* [Tools](https://github.com/glivera-team/Wiki/wiki/Tools)
+[Tools](https://github.com/glivera-team/Wiki/wiki/Tools)
 
 ## Back-end
 
