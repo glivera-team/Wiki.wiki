@@ -25,6 +25,9 @@
 
 [Tools](https://github.com/glivera-team/Wiki/wiki/Tools)
 
+## Forms
+[Маски ввода](https://github.com/glivera-team/Wiki/wiki/Forms:%D0%9C%D0%B0%D1%81%D0%BA%D0%B8-%D0%B2%D0%B2%D0%BE%D0%B4%D0%B0)
+
 ## Back-end
 
 [PHP](https://github.com/glivera-team/Wiki/wiki/PHP)
