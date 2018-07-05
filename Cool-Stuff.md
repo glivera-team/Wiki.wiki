@@ -15,3 +15,6 @@
 * [CSS only scroll indicator](https://codepen.io/MadeByMike/pen/ZOrEmr)
 
   > _Индикатор скролла на чистом CSS._
+
+* [Интересное использование CSS Grids.](https://codepen.io/mxbck/live/81020404c9d5fd873a717c4612c914dd)
+  > _Наткнулся на довольно интересную вёрстку, которая хорошо демонстрирует использование CSS Grids._
