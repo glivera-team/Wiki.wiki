@@ -51,3 +51,7 @@
 * [Flipcountdown](https://github.com/xdan/flipcountdown)
 
   > _Таймер обратного отсчета._
+
+* [Popper.js](https://popper.js.org/)
+
+  > _A kickass library used to manage poppers in web applicationsNow much more._
